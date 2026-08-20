@@ -1,0 +1,40 @@
+{
+  "name": "today-todo-app",
+  "version": "1.0.0",
+  "description": "오늘의 할 일 앱",
+  "main": "main.js",
+  "author": "mikael9494@gmail.com",
+  "license": "ISC",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.mikael.todaytodo",
+    "productName": "오늘의 할 일",
+    "files": [
+      "main.js",
+      "index.html",
+      "style.css",
+      "app.js"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}
