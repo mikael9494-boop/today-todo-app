@@ -7,7 +7,8 @@
   "license": "ISC",
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder"
+    "dist": "electron-builder",
+    "test": "node --test"
   },
   "build": {
     "appId": "com.mikael.todaytodo",
@@ -16,7 +17,8 @@
       "main.js",
       "index.html",
       "style.css",
-      "app.js"
+      "app.js",
+      "utils.js"
     ],
     "win": {
       "target": [
