@@ -102,12 +102,4 @@ function render() {
   emptyTitle.textContent = tasks.length && !visibleTasks.length ? "이 필터에는 할 일이 없어요" : "아직 할 일이 없어요";
 }
 
-function formatDate(date) {
-  return new Intl.DateTimeFormat("ko-KR", { month: "long", day: "numeric", weekday: "short" }).format(date).toUpperCase();
-}
-
-function escapeHtml(value) {
-  return value.replace(/[&<>'"]/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", "\"": "&quot;" }[character]));
-}
-
 render();
